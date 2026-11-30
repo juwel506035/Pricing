@@ -1,0 +1,8 @@
+[
+  { "model": "iPhone 15", "unitsSold": 128 },
+  { "model": "Galaxy S24", "unitsSold": 112 },
+  { "model": "Pixel 8", "unitsSold": 86 },
+  { "model": "OnePlus 12", "unitsSold": 74 },
+  { "model": "Xiaomi 14", "unitsSold": 96 },
+  { "model": "Nothing Phone 2", "unitsSold": 58 }
+]
